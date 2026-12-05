@@ -2,7 +2,7 @@
 
 Four free, open-source apps for recording voices, producing dialogue, making game characters, and chatting with them on your own PC. Start with the app that fits what you're making.
 
-[Visit Fel's Studio](https://fel101.github.io/) to hear a scene and see a character walking in Godot.
+[Visit Fel's Studio](https://fel101.github.io/) to hear a scene, meet one character in 17 art styles, and watch a short video of each app.
 
 | App | What you can make | Get it |
 | --- | --- | --- |
